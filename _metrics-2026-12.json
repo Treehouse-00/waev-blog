@@ -1,0 +1,2897 @@
+{
+  "schema": "growth-metrics/v1",
+  "generated_at": "2026-12-01T15:07:47.557Z",
+  "report_month": "2026-12",
+  "window": {
+    "start": "2026-11-02",
+    "end": "2026-11-29",
+    "days": 28,
+    "cf_since": "2026-11-02T00:00:00Z",
+    "cf_until": "2026-11-29T23:59:59Z"
+  },
+  "data_gaps": [
+    "aeo: PERPLEXITY_API_KEY not provided (optional metric)"
+  ],
+  "north_star": {
+    "referrals": 10,
+    "requests": 10,
+    "source": "cloudflare"
+  },
+  "search": {
+    "impressions": 9432,
+    "clicks": 121,
+    "ctr": 0.012828668363019508,
+    "queries_tracked": 372,
+    "top_queries": [
+      {
+        "query": "dbm",
+        "position": 12.256756756756756,
+        "impressions": 148,
+        "clicks": 0,
+        "ctr": 0
+      },
+      {
+        "query": "what is dbm",
+        "position": 10.885964912280702,
+        "impressions": 114,
+        "clicks": 0,
+        "ctr": 0
+      },
+      {
+        "query": "what is meshcore",
+        "position": 10.758241758241759,
+        "impressions": 91,
+        "clicks": 0,
+        "ctr": 0
+      },
+      {
+        "query": "meshcore",
+        "position": 24.240963855421686,
+        "impressions": 83,
+        "clicks": 0,
+        "ctr": 0
+      },
+      {
+        "query": "meshcore gateway",
+        "position": 6.246376811594203,
+        "impressions": 69,
+        "clicks": 2,
+        "ctr": 0.028985507246376812
+      },
+      {
+        "query": "lora antenna tuning",
+        "position": 6.388888888888889,
+        "impressions": 36,
+        "clicks": 0,
+        "ctr": 0
+      },
+      {
+        "query": "what does dbm mean",
+        "position": 30.857142857142858,
+        "impressions": 35,
+        "clicks": 0,
+        "ctr": 0
+      },
+      {
+        "query": "meshcore internet gateway",
+        "position": 5.666666666666667,
+        "impressions": 30,
+        "clicks": 2,
+        "ctr": 0.06666666666666667
+      },
+      {
+        "query": "lora snr",
+        "position": 7.3,
+        "impressions": 30,
+        "clicks": 0,
+        "ctr": 0
+      },
+      {
+        "query": "ridgeline meshcore",
+        "position": 5.068965517241379,
+        "impressions": 29,
+        "clicks": 0,
+        "ctr": 0
+      },
+      {
+        "query": "snr lora",
+        "position": 5.296296296296297,
+        "impressions": 27,
+        "clicks": 1,
+        "ctr": 0.037037037037037035
+      },
+      {
+        "query": "what is a meshcore observer",
+        "position": 5.444444444444445,
+        "impressions": 27,
+        "clicks": 0,
+        "ctr": 0
+      },
+      {
+        "query": "dbm unit",
+        "position": 10.5,
+        "impressions": 26,
+        "clicks": 0,
+        "ctr": 0
+      },
+      {
+        "query": "meshcore snr",
+        "position": 7.48,
+        "impressions": 25,
+        "clicks": 0,
+        "ctr": 0
+      },
+      {
+        "query": "waev meshcore",
+        "position": 1.25,
+        "impressions": 24,
+        "clicks": 0,
+        "ctr": 0
+      },
+      {
+        "query": "waev outpost",
+        "position": 6.875,
+        "impressions": 24,
+        "clicks": 0,
+        "ctr": 0
+      },
+      {
+        "query": "dbm vs db",
+        "position": 27.363636363636363,
+        "impressions": 22,
+        "clicks": 0,
+        "ctr": 0
+      },
+      {
+        "query": "meshcore repeater",
+        "position": 14.619047619047619,
+        "impressions": 21,
+        "clicks": 0,
+        "ctr": 0
+      },
+      {
+        "query": "rak meshcore",
+        "position": 8.904761904761905,
+        "impressions": 21,
+        "clicks": 0,
+        "ctr": 0
+      },
+      {
+        "query": "meshcore packet structure",
+        "position": 9.15,
+        "impressions": 20,
+        "clicks": 1,
+        "ctr": 0.05
+      },
+      {
+        "query": "dbm db",
+        "position": 27.7,
+        "impressions": 20,
+        "clicks": 0,
+        "ctr": 0
+      },
+      {
+        "query": "17dbm",
+        "position": 46.111111111111114,
+        "impressions": 18,
+        "clicks": 0,
+        "ctr": 0
+      },
+      {
+        "query": "77dbm",
+        "position": 7.555555555555555,
+        "impressions": 18,
+        "clicks": 0,
+        "ctr": 0
+      },
+      {
+        "query": "dbm meaning",
+        "position": 21.941176470588236,
+        "impressions": 17,
+        "clicks": 0,
+        "ctr": 0
+      },
+      {
+        "query": "dbm scale",
+        "position": 9.411764705882353,
+        "impressions": 17,
+        "clicks": 0,
+        "ctr": 0
+      },
+      {
+        "query": "meshcore packet types",
+        "position": 4.875,
+        "impressions": 16,
+        "clicks": 0,
+        "ctr": 0
+      },
+      {
+        "query": "meshcore mqtt setup",
+        "position": 7.357142857142857,
+        "impressions": 14,
+        "clicks": 1,
+        "ctr": 0.07142857142857142
+      },
+      {
+        "query": "meshcore map",
+        "position": 18,
+        "impressions": 14,
+        "clicks": 0,
+        "ctr": 0
+      },
+      {
+        "query": "off-grid network",
+        "position": 67.92857142857143,
+        "impressions": 14,
+        "clicks": 0,
+        "ctr": 0
+      },
+      {
+        "query": "meshcore aprs",
+        "position": 2.1538461538461537,
+        "impressions": 13,
+        "clicks": 0,
+        "ctr": 0
+      },
+      {
+        "query": "dbm units",
+        "position": 12.166666666666666,
+        "impressions": 12,
+        "clicks": 0,
+        "ctr": 0
+      },
+      {
+        "query": "mesh analyzer",
+        "position": 10.833333333333334,
+        "impressions": 12,
+        "clicks": 0,
+        "ctr": 0
+      },
+      {
+        "query": "meshcore mqtt gateway",
+        "position": 5.916666666666667,
+        "impressions": 12,
+        "clicks": 0,
+        "ctr": 0
+      },
+      {
+        "query": "rak4631 vs heltec v4",
+        "position": 6.818181818181818,
+        "impressions": 11,
+        "clicks": 2,
+        "ctr": 0.18181818181818182
+      },
+      {
+        "query": "dbm measurement",
+        "position": 12.545454545454545,
+        "impressions": 11,
+        "clicks": 0,
+        "ctr": 0
+      },
+      {
+        "query": "snr meshcore",
+        "position": 7.545454545454546,
+        "impressions": 11,
+        "clicks": 0,
+        "ctr": 0
+      },
+      {
+        "query": "meshcore mqtt broker",
+        "position": 7.8,
+        "impressions": 10,
+        "clicks": 1,
+        "ctr": 0.1
+      },
+      {
+        "query": "import mesh radio communication",
+        "position": 28.5,
+        "impressions": 10,
+        "clicks": 0,
+        "ctr": 0
+      },
+      {
+        "query": "whats dbm",
+        "position": 8.7,
+        "impressions": 10,
+        "clicks": 0,
+        "ctr": 0
+      },
+      {
+        "query": "lora v3 vs v4",
+        "position": 9.444444444444445,
+        "impressions": 9,
+        "clicks": 0,
+        "ctr": 0
+      },
+      {
+        "query": "mosquitto jwt",
+        "position": 22.555555555555557,
+        "impressions": 9,
+        "clicks": 0,
+        "ctr": 0
+      },
+      {
+        "query": "what does dbm stand for",
+        "position": 10.88888888888889,
+        "impressions": 9,
+        "clicks": 0,
+        "ctr": 0
+      },
+      {
+        "query": "what is a dbm",
+        "position": 11.11111111111111,
+        "impressions": 9,
+        "clicks": 0,
+        "ctr": 0
+      },
+      {
+        "query": "heltec meshcore",
+        "position": 7.5,
+        "impressions": 8,
+        "clicks": 1,
+        "ctr": 0.125
+      },
+      {
+        "query": "? is measured in dbm (decibels per milliwatt), with 0 dbm equal to 1 milliwatt.",
+        "position": 8.125,
+        "impressions": 8,
+        "clicks": 0,
+        "ctr": 0
+      },
+      {
+        "query": "dbm decibel milliwatt",
+        "position": 19,
+        "impressions": 8,
+        "clicks": 0,
+        "ctr": 0
+      },
+      {
+        "query": "dbm values",
+        "position": 10.5,
+        "impressions": 8,
+        "clicks": 0,
+        "ctr": 0
+      },
+      {
+        "query": "meshcore mqtt",
+        "position": 12.5,
+        "impressions": 8,
+        "clicks": 0,
+        "ctr": 0
+      },
+      {
+        "query": "meshcore observer",
+        "position": 20.75,
+        "impressions": 8,
+        "clicks": 0,
+        "ctr": 0
+      },
+      {
+        "query": "what is mesh core",
+        "position": 10.875,
+        "impressions": 8,
+        "clicks": 0,
+        "ctr": 0
+      },
+      {
+        "query": "heltec v4 meshcore",
+        "position": 8.714285714285715,
+        "impressions": 7,
+        "clicks": 0,
+        "ctr": 0
+      },
+      {
+        "query": "heltec vs rak",
+        "position": 3.7142857142857144,
+        "impressions": 7,
+        "clicks": 0,
+        "ctr": 0
+      },
+      {
+        "query": "is meshcore encrypted",
+        "position": 9.857142857142858,
+        "impressions": 7,
+        "clicks": 0,
+        "ctr": 0
+      },
+      {
+        "query": "meshcore to mqtt",
+        "position": 6.571428571428571,
+        "impressions": 7,
+        "clicks": 0,
+        "ctr": 0
+      },
+      {
+        "query": "upstream snr db",
+        "position": 54.857142857142854,
+        "impressions": 7,
+        "clicks": 0,
+        "ctr": 0
+      },
+      {
+        "query": "meshcore analyzer",
+        "position": 19.5,
+        "impressions": 6,
+        "clicks": 1,
+        "ctr": 0.16666666666666666
+      },
+      {
+        "query": "meshcore mqtt live map",
+        "position": 7.5,
+        "impressions": 6,
+        "clicks": 1,
+        "ctr": 0.16666666666666666
+      },
+      {
+        "query": "30dbm",
+        "position": 4.666666666666666,
+        "impressions": 6,
+        "clicks": 0,
+        "ctr": 0
+      },
+      {
+        "query": "dbm power",
+        "position": 22,
+        "impressions": 6,
+        "clicks": 0,
+        "ctr": 0
+      },
+      {
+        "query": "dbm radio",
+        "position": 7.166666666666667,
+        "impressions": 6,
+        "clicks": 0,
+        "ctr": 0
+      },
+      {
+        "query": "dbm stands for",
+        "position": 11,
+        "impressions": 6,
+        "clicks": 0,
+        "ctr": 0
+      },
+      {
+        "query": "how does meshcore routing work",
+        "position": 6.5,
+        "impressions": 6,
+        "clicks": 0,
+        "ctr": 0
+      },
+      {
+        "query": "mesh router vs trumpet",
+        "position": 7.833333333333333,
+        "impressions": 6,
+        "clicks": 0,
+        "ctr": 0
+      },
+      {
+        "query": "meshcore advert",
+        "position": 9,
+        "impressions": 6,
+        "clicks": 0,
+        "ctr": 0
+      },
+      {
+        "query": "meshcore firmware",
+        "position": 37.166666666666664,
+        "impressions": 6,
+        "clicks": 0,
+        "ctr": 0
+      },
+      {
+        "query": "meshcore routing",
+        "position": 5.833333333333333,
+        "impressions": 6,
+        "clicks": 0,
+        "ctr": 0
+      },
+      {
+        "query": "meshcore what is it",
+        "position": 9.166666666666666,
+        "impressions": 6,
+        "clicks": 0,
+        "ctr": 0
+      },
+      {
+        "query": "oem mesh radio",
+        "position": 8.833333333333332,
+        "impressions": 6,
+        "clicks": 0,
+        "ctr": 0
+      },
+      {
+        "query": "what are dbm",
+        "position": 14.833333333333334,
+        "impressions": 6,
+        "clicks": 0,
+        "ctr": 0
+      },
+      {
+        "query": "what dbm",
+        "position": 9.5,
+        "impressions": 6,
+        "clicks": 0,
+        "ctr": 0
+      },
+      {
+        "query": "dbm definition",
+        "position": 10.8,
+        "impressions": 5,
+        "clicks": 0,
+        "ctr": 0
+      },
+      {
+        "query": "dbm number",
+        "position": 9,
+        "impressions": 5,
+        "clicks": 0,
+        "ctr": 0
+      },
+      {
+        "query": "dbm value",
+        "position": 8.2,
+        "impressions": 5,
+        "clicks": 0,
+        "ctr": 0
+      },
+      {
+        "query": "dbm wifi",
+        "position": 28.8,
+        "impressions": 5,
+        "clicks": 0,
+        "ctr": 0
+      },
+      {
+        "query": "how does dbm work",
+        "position": 7.8,
+        "impressions": 5,
+        "clicks": 0,
+        "ctr": 0
+      },
+      {
+        "query": "mesh observer",
+        "position": 9,
+        "impressions": 5,
+        "clicks": 0,
+        "ctr": 0
+      },
+      {
+        "query": "meshcore mqtt bridge",
+        "position": 13.2,
+        "impressions": 5,
+        "clicks": 0,
+        "ctr": 0
+      },
+      {
+        "query": "meshcore observer map",
+        "position": 15.2,
+        "impressions": 5,
+        "clicks": 0,
+        "ctr": 0
+      },
+      {
+        "query": "meshcore packet format",
+        "position": 8.2,
+        "impressions": 5,
+        "clicks": 0,
+        "ctr": 0
+      },
+      {
+        "query": "mosquitto jwt auth",
+        "position": 25,
+        "impressions": 5,
+        "clicks": 0,
+        "ctr": 0
+      },
+      {
+        "query": "network observer",
+        "position": 9.2,
+        "impressions": 5,
+        "clicks": 0,
+        "ctr": 0
+      },
+      {
+        "query": "rak wireless meshcore",
+        "position": 10.2,
+        "impressions": 5,
+        "clicks": 0,
+        "ctr": 0
+      },
+      {
+        "query": "rssi vs snr",
+        "position": 15.6,
+        "impressions": 5,
+        "clicks": 0,
+        "ctr": 0
+      },
+      {
+        "query": "signal to noise ratio broadband",
+        "position": 37.8,
+        "impressions": 5,
+        "clicks": 0,
+        "ctr": 0
+      },
+      {
+        "query": "what does dbm measure",
+        "position": 10,
+        "impressions": 5,
+        "clicks": 0,
+        "ctr": 0
+      },
+      {
+        "query": "what is -30dbm",
+        "position": 10,
+        "impressions": 5,
+        "clicks": 0,
+        "ctr": 0
+      },
+      {
+        "query": "what is meshcore?",
+        "position": 10.2,
+        "impressions": 5,
+        "clicks": 0,
+        "ctr": 0
+      },
+      {
+        "query": "what unit is dbm",
+        "position": 10.2,
+        "impressions": 5,
+        "clicks": 0,
+        "ctr": 0
+      },
+      {
+        "query": "20 dbm",
+        "position": 12,
+        "impressions": 4,
+        "clicks": 0,
+        "ctr": 0
+      },
+      {
+        "query": "dbm signal",
+        "position": 23.5,
+        "impressions": 4,
+        "clicks": 0,
+        "ctr": 0
+      },
+      {
+        "query": "export mobile mesh radio",
+        "position": 24.5,
+        "impressions": 4,
+        "clicks": 0,
+        "ctr": 0
+      },
+      {
+        "query": "hop count",
+        "position": 15.25,
+        "impressions": 4,
+        "clicks": 0,
+        "ctr": 0
+      },
+      {
+        "query": "mescore",
+        "position": 17.75,
+        "impressions": 4,
+        "clicks": 0,
+        "ctr": 0
+      },
+      {
+        "query": "meshanalyzer",
+        "position": 9.75,
+        "impressions": 4,
+        "clicks": 0,
+        "ctr": 0
+      },
+      {
+        "query": "meshcore heltec v2",
+        "position": 25.5,
+        "impressions": 4,
+        "clicks": 0,
+        "ctr": 0
+      },
+      {
+        "query": "meshcore naming convention",
+        "position": 6.5,
+        "impressions": 4,
+        "clicks": 0,
+        "ctr": 0
+      },
+      {
+        "query": "meshcore radio",
+        "position": 29.5,
+        "impressions": 4,
+        "clicks": 0,
+        "ctr": 0
+      },
+      {
+        "query": "signal level dbm",
+        "position": 32,
+        "impressions": 4,
+        "clicks": 0,
+        "ctr": 0
+      },
+      {
+        "query": "signal strength dbm",
+        "position": 36.75,
+        "impressions": 4,
+        "clicks": 0,
+        "ctr": 0
+      },
+      {
+        "query": "signal strength in dbm",
+        "position": 41.5,
+        "impressions": 4,
+        "clicks": 0,
+        "ctr": 0
+      },
+      {
+        "query": "snr lorawan",
+        "position": 11.75,
+        "impressions": 4,
+        "clicks": 0,
+        "ctr": 0
+      },
+      {
+        "query": "what is a meshcore room server",
+        "position": 11,
+        "impressions": 4,
+        "clicks": 0,
+        "ctr": 0
+      },
+      {
+        "query": "what is the difference between db and dbm",
+        "position": 14,
+        "impressions": 4,
+        "clicks": 0,
+        "ctr": 0
+      },
+      {
+        "query": "0 dbm",
+        "position": 10.666666666666666,
+        "impressions": 3,
+        "clicks": 0,
+        "ctr": 0
+      },
+      {
+        "query": "1 dbm",
+        "position": 9.333333333333334,
+        "impressions": 3,
+        "clicks": 0,
+        "ctr": 0
+      },
+      {
+        "query": "d.b.m",
+        "position": 12.333333333333334,
+        "impressions": 3,
+        "clicks": 0,
+        "ctr": 0
+      },
+      {
+        "query": "db vs dbm",
+        "position": 27.333333333333332,
+        "impressions": 3,
+        "clicks": 0,
+        "ctr": 0
+      },
+      {
+        "query": "dbm explained",
+        "position": 11,
+        "impressions": 3,
+        "clicks": 0,
+        "ctr": 0
+      },
+      {
+        "query": "dbm radio signal strength",
+        "position": 7.333333333333333,
+        "impressions": 3,
+        "clicks": 0,
+        "ctr": 0
+      },
+      {
+        "query": "dbm range",
+        "position": 5.333333333333333,
+        "impressions": 3,
+        "clicks": 0,
+        "ctr": 0
+      },
+      {
+        "query": "dbm stand for",
+        "position": 10,
+        "impressions": 3,
+        "clicks": 0,
+        "ctr": 0
+      },
+      {
+        "query": "dbm unit full form",
+        "position": 8.666666666666668,
+        "impressions": 3,
+        "clicks": 0,
+        "ctr": 0
+      },
+      {
+        "query": "export vehicle mesh radio",
+        "position": 33,
+        "impressions": 3,
+        "clicks": 0,
+        "ctr": 0
+      },
+      {
+        "query": "haven node",
+        "position": 40.666666666666664,
+        "impressions": 3,
+        "clicks": 0,
+        "ctr": 0
+      },
+      {
+        "query": "import emergency mesh radio",
+        "position": 43,
+        "impressions": 3,
+        "clicks": 0,
+        "ctr": 0
+      },
+      {
+        "query": "is higher dbm better on signal",
+        "position": 35.666666666666664,
+        "impressions": 3,
+        "clicks": 0,
+        "ctr": 0
+      },
+      {
+        "query": "lora signal to noise ratio is",
+        "position": 3,
+        "impressions": 3,
+        "clicks": 0,
+        "ctr": 0
+      },
+      {
+        "query": "mashcore",
+        "position": 13.666666666666666,
+        "impressions": 3,
+        "clicks": 0,
+        "ctr": 0
+      },
+      {
+        "query": "meaning of dbm",
+        "position": 18.333333333333332,
+        "impressions": 3,
+        "clicks": 0,
+        "ctr": 0
+      },
+      {
+        "query": "mesh core",
+        "position": 23.666666666666668,
+        "impressions": 3,
+        "clicks": 0,
+        "ctr": 0
+      },
+      {
+        "query": "mesh map",
+        "position": 23,
+        "impressions": 3,
+        "clicks": 0,
+        "ctr": 0
+      },
+      {
+        "query": "mesh monitors",
+        "position": 31.333333333333332,
+        "impressions": 3,
+        "clicks": 0,
+        "ctr": 0
+      },
+      {
+        "query": "meshanalytics.co",
+        "position": 40.333333333333336,
+        "impressions": 3,
+        "clicks": 0,
+        "ctr": 0
+      },
+      {
+        "query": "meshcore heltec",
+        "position": 16.666666666666664,
+        "impressions": 3,
+        "clicks": 0,
+        "ctr": 0
+      },
+      {
+        "query": "meshcore network",
+        "position": 15.666666666666666,
+        "impressions": 3,
+        "clicks": 0,
+        "ctr": 0
+      },
+      {
+        "query": "meshcore repeater observer",
+        "position": 16,
+        "impressions": 3,
+        "clicks": 0,
+        "ctr": 0
+      },
+      {
+        "query": "meshcore.io flasher",
+        "position": 20.666666666666668,
+        "impressions": 3,
+        "clicks": 0,
+        "ctr": 0
+      },
+      {
+        "query": "network observers",
+        "position": 6,
+        "impressions": 3,
+        "clicks": 0,
+        "ctr": 0
+      },
+      {
+        "query": "snr margin",
+        "position": 61,
+        "impressions": 3,
+        "clicks": 0,
+        "ctr": 0
+      },
+      {
+        "query": "what's dbm",
+        "position": 10.333333333333334,
+        "impressions": 3,
+        "clicks": 0,
+        "ctr": 0
+      },
+      {
+        "query": "+20 dbm",
+        "position": 9,
+        "impressions": 2,
+        "clicks": 0,
+        "ctr": 0
+      },
+      {
+        "query": "10 dbm",
+        "position": 15,
+        "impressions": 2,
+        "clicks": 0,
+        "ctr": 0
+      },
+      {
+        "query": "22 dbm",
+        "position": 9.5,
+        "impressions": 2,
+        "clicks": 0,
+        "ctr": 0
+      },
+      {
+        "query": "27dbm",
+        "position": 13,
+        "impressions": 2,
+        "clicks": 0,
+        "ctr": 0
+      },
+      {
+        "query": "30 dbm",
+        "position": 6,
+        "impressions": 2,
+        "clicks": 0,
+        "ctr": 0
+      },
+      {
+        "query": "60dbm",
+        "position": 9,
+        "impressions": 2,
+        "clicks": 0,
+        "ctr": 0
+      },
+      {
+        "query": "community mesh network",
+        "position": 31.5,
+        "impressions": 2,
+        "clicks": 0,
+        "ctr": 0
+      },
+      {
+        "query": "d b m",
+        "position": 17.5,
+        "impressions": 2,
+        "clicks": 0,
+        "ctr": 0
+      },
+      {
+        "query": "db and dbm",
+        "position": 31,
+        "impressions": 2,
+        "clicks": 0,
+        "ctr": 0
+      },
+      {
+        "query": "db dbm",
+        "position": 22,
+        "impressions": 2,
+        "clicks": 0,
+        "ctr": 0
+      },
+      {
+        "query": "db signals",
+        "position": 36.5,
+        "impressions": 2,
+        "clicks": 0,
+        "ctr": 0
+      },
+      {
+        "query": "dbm full form",
+        "position": 10,
+        "impressions": 2,
+        "clicks": 0,
+        "ctr": 0
+      },
+      {
+        "query": "dbm full meaning",
+        "position": 31.5,
+        "impressions": 2,
+        "clicks": 0,
+        "ctr": 0
+      },
+      {
+        "query": "dbm means",
+        "position": 12,
+        "impressions": 2,
+        "clicks": 0,
+        "ctr": 0
+      },
+      {
+        "query": "dbm power levels",
+        "position": 9,
+        "impressions": 2,
+        "clicks": 0,
+        "ctr": 0
+      },
+      {
+        "query": "dbm reading",
+        "position": 14.5,
+        "impressions": 2,
+        "clicks": 0,
+        "ctr": 0
+      },
+      {
+        "query": "dbm signal strength",
+        "position": 10.5,
+        "impressions": 2,
+        "clicks": 0,
+        "ctr": 0
+      },
+      {
+        "query": "dbm what is it",
+        "position": 8.5,
+        "impressions": 2,
+        "clicks": 0,
+        "ctr": 0
+      },
+      {
+        "query": "dbm.",
+        "position": 10.5,
+        "impressions": 2,
+        "clicks": 0,
+        "ctr": 0
+      },
+      {
+        "query": "decibel milliwatt",
+        "position": 16,
+        "impressions": 2,
+        "clicks": 0,
+        "ctr": 0
+      },
+      {
+        "query": "define dbm",
+        "position": 13.5,
+        "impressions": 2,
+        "clicks": 0,
+        "ctr": 0
+      },
+      {
+        "query": "emergency mesh radio oem",
+        "position": 16.5,
+        "impressions": 2,
+        "clicks": 0,
+        "ctr": 0
+      },
+      {
+        "query": "flasher.meshcore.io",
+        "position": 7,
+        "impressions": 2,
+        "clicks": 0,
+        "ctr": 0
+      },
+      {
+        "query": "heltec v4 noise floor",
+        "position": 17.5,
+        "impressions": 2,
+        "clicks": 0,
+        "ctr": 0
+      },
+      {
+        "query": "how does meshcore work",
+        "position": 18,
+        "impressions": 2,
+        "clicks": 0,
+        "ctr": 0
+      },
+      {
+        "query": "how meshcore works",
+        "position": 8.5,
+        "impressions": 2,
+        "clicks": 0,
+        "ctr": 0
+      },
+      {
+        "query": "localmesh",
+        "position": 29,
+        "impressions": 2,
+        "clicks": 0,
+        "ctr": 0
+      },
+      {
+        "query": "lora",
+        "position": 1.5,
+        "impressions": 2,
+        "clicks": 0,
+        "ctr": 0
+      },
+      {
+        "query": "lora meshcore",
+        "position": 5,
+        "impressions": 2,
+        "clicks": 0,
+        "ctr": 0
+      },
+      {
+        "query": "mechcore",
+        "position": 5,
+        "impressions": 2,
+        "clicks": 0,
+        "ctr": 0
+      },
+      {
+        "query": "mesh group os",
+        "position": 16.5,
+        "impressions": 2,
+        "clicks": 0,
+        "ctr": 0
+      },
+      {
+        "query": "mesh maps",
+        "position": 20,
+        "impressions": 2,
+        "clicks": 0,
+        "ctr": 0
+      },
+      {
+        "query": "meshbuilder",
+        "position": 3,
+        "impressions": 2,
+        "clicks": 0,
+        "ctr": 0
+      },
+      {
+        "query": "meshcore 500",
+        "position": 16,
+        "impressions": 2,
+        "clicks": 0,
+        "ctr": 0
+      },
+      {
+        "query": "meshcore 500khz",
+        "position": 16.5,
+        "impressions": 2,
+        "clicks": 0,
+        "ctr": 0
+      },
+      {
+        "query": "meshcore decoder",
+        "position": 16.5,
+        "impressions": 2,
+        "clicks": 0,
+        "ctr": 0
+      },
+      {
+        "query": "meshcore explained",
+        "position": 10.5,
+        "impressions": 2,
+        "clicks": 0,
+        "ctr": 0
+      },
+      {
+        "query": "meshcore flasher linux",
+        "position": 31.5,
+        "impressions": 2,
+        "clicks": 0,
+        "ctr": 0
+      },
+      {
+        "query": "meshcore hardware",
+        "position": 26.5,
+        "impressions": 2,
+        "clicks": 0,
+        "ctr": 0
+      },
+      {
+        "query": "meshcore heltec v4",
+        "position": 11,
+        "impressions": 2,
+        "clicks": 0,
+        "ctr": 0
+      },
+      {
+        "query": "meshcore io flasher",
+        "position": 41.5,
+        "impressions": 2,
+        "clicks": 0,
+        "ctr": 0
+      },
+      {
+        "query": "meshcore lora",
+        "position": 30.5,
+        "impressions": 2,
+        "clicks": 0,
+        "ctr": 0
+      },
+      {
+        "query": "meshcore map live",
+        "position": 12,
+        "impressions": 2,
+        "clicks": 0,
+        "ctr": 0
+      },
+      {
+        "query": "meshcore meaning",
+        "position": 10.5,
+        "impressions": 2,
+        "clicks": 0,
+        "ctr": 0
+      },
+      {
+        "query": "meshcore observer node",
+        "position": 11.5,
+        "impressions": 2,
+        "clicks": 0,
+        "ctr": 0
+      },
+      {
+        "query": "meshcore rak",
+        "position": 10,
+        "impressions": 2,
+        "clicks": 0,
+        "ctr": 0
+      },
+      {
+        "query": "meshcore room server",
+        "position": 21.5,
+        "impressions": 2,
+        "clicks": 0,
+        "ctr": 0
+      },
+      {
+        "query": "meshcore uses",
+        "position": 10.5,
+        "impressions": 2,
+        "clicks": 0,
+        "ctr": 0
+      },
+      {
+        "query": "meshcore web client",
+        "position": 27.5,
+        "impressions": 2,
+        "clicks": 0,
+        "ctr": 0
+      },
+      {
+        "query": "nanovna swr",
+        "position": 15.5,
+        "impressions": 2,
+        "clicks": 0,
+        "ctr": 0
+      },
+      {
+        "query": "negative snr",
+        "position": 16,
+        "impressions": 2,
+        "clicks": 0,
+        "ctr": 0
+      },
+      {
+        "query": "network observer meaning",
+        "position": 9.5,
+        "impressions": 2,
+        "clicks": 0,
+        "ctr": 0
+      },
+      {
+        "query": "oem mesh radio communication",
+        "position": 25,
+        "impressions": 2,
+        "clicks": 0,
+        "ctr": 0
+      },
+      {
+        "query": "snr mesh",
+        "position": 8,
+        "impressions": 2,
+        "clicks": 0,
+        "ctr": 0
+      },
+      {
+        "query": "what does a dbm measurement represent?",
+        "position": 8,
+        "impressions": 2,
+        "clicks": 0,
+        "ctr": 0
+      },
+      {
+        "query": "what does dbm",
+        "position": 18.5,
+        "impressions": 2,
+        "clicks": 0,
+        "ctr": 0
+      },
+      {
+        "query": "what is an observer",
+        "position": 3.5,
+        "impressions": 2,
+        "clicks": 0,
+        "ctr": 0
+      },
+      {
+        "query": "what is dbm?",
+        "position": 10.5,
+        "impressions": 2,
+        "clicks": 0,
+        "ctr": 0
+      },
+      {
+        "query": "what is hop count",
+        "position": 19.5,
+        "impressions": 2,
+        "clicks": 0,
+        "ctr": 0
+      },
+      {
+        "query": "what is signal strength dbm",
+        "position": 21.5,
+        "impressions": 2,
+        "clicks": 0,
+        "ctr": 0
+      },
+      {
+        "query": "what is the dbm",
+        "position": 15,
+        "impressions": 2,
+        "clicks": 0,
+        "ctr": 0
+      },
+      {
+        "query": "whats a dbm",
+        "position": 11,
+        "impressions": 2,
+        "clicks": 0,
+        "ctr": 0
+      },
+      {
+        "query": "whats meshcore",
+        "position": 11,
+        "impressions": 2,
+        "clicks": 0,
+        "ctr": 0
+      },
+      {
+        "query": "why is signal strength measured in negative db",
+        "position": 25,
+        "impressions": 2,
+        "clicks": 0,
+        "ctr": 0
+      },
+      {
+        "query": "snr dbm",
+        "position": 17,
+        "impressions": 1,
+        "clicks": 1,
+        "ctr": 1
+      },
+      {
+        "query": "+20dbm",
+        "position": 11,
+        "impressions": 1,
+        "clicks": 0,
+        "ctr": 0
+      },
+      {
+        "query": "-40 dbm",
+        "position": 1,
+        "impressions": 1,
+        "clicks": 0,
+        "ctr": 0
+      },
+      {
+        "query": "0dbm",
+        "position": 10,
+        "impressions": 1,
+        "clicks": 0,
+        "ctr": 0
+      },
+      {
+        "query": "100dbm",
+        "position": 23,
+        "impressions": 1,
+        "clicks": 0,
+        "ctr": 0
+      },
+      {
+        "query": "10dbm",
+        "position": 2,
+        "impressions": 1,
+        "clicks": 0,
+        "ctr": 0
+      },
+      {
+        "query": "15dbm",
+        "position": 8,
+        "impressions": 1,
+        "clicks": 0,
+        "ctr": 0
+      },
+      {
+        "query": "17 dbm",
+        "position": 10,
+        "impressions": 1,
+        "clicks": 0,
+        "ctr": 0
+      },
+      {
+        "query": "2",
+        "position": 4,
+        "impressions": 1,
+        "clicks": 0,
+        "ctr": 0
+      },
+      {
+        "query": "20dbm",
+        "position": 11,
+        "impressions": 1,
+        "clicks": 0,
+        "ctr": 0
+      },
+      {
+        "query": "26 dbm",
+        "position": 9,
+        "impressions": 1,
+        "clicks": 0,
+        "ctr": 0
+      },
+      {
+        "query": "28dbm",
+        "position": 3,
+        "impressions": 1,
+        "clicks": 0,
+        "ctr": 0
+      },
+      {
+        "query": "29 dbm",
+        "position": 10,
+        "impressions": 1,
+        "clicks": 0,
+        "ctr": 0
+      },
+      {
+        "query": "3 dbm",
+        "position": 3,
+        "impressions": 1,
+        "clicks": 0,
+        "ctr": 0
+      },
+      {
+        "query": "33dbm",
+        "position": 5,
+        "impressions": 1,
+        "clicks": 0,
+        "ctr": 0
+      },
+      {
+        "query": "37dbm",
+        "position": 39,
+        "impressions": 1,
+        "clicks": 0,
+        "ctr": 0
+      },
+      {
+        "query": "50dbm",
+        "position": 9,
+        "impressions": 1,
+        "clicks": 0,
+        "ctr": 0
+      },
+      {
+        "query": "6 dbm",
+        "position": 9,
+        "impressions": 1,
+        "clicks": 0,
+        "ctr": 0
+      },
+      {
+        "query": "80 dbm",
+        "position": 12,
+        "impressions": 1,
+        "clicks": 0,
+        "ctr": 0
+      },
+      {
+        "query": "any others?",
+        "position": 4,
+        "impressions": 1,
+        "clicks": 0,
+        "ctr": 0
+      },
+      {
+        "query": "aprs bandwidth",
+        "position": 10,
+        "impressions": 1,
+        "clicks": 0,
+        "ctr": 0
+      },
+      {
+        "query": "aprs freq",
+        "position": 42,
+        "impressions": 1,
+        "clicks": 0,
+        "ctr": 0
+      },
+      {
+        "query": "aprs frequencies",
+        "position": 12,
+        "impressions": 1,
+        "clicks": 0,
+        "ctr": 0
+      },
+      {
+        "query": "best dbm",
+        "position": 13,
+        "impressions": 1,
+        "clicks": 0,
+        "ctr": 0
+      },
+      {
+        "query": "bulk fixed mesh communication",
+        "position": 41,
+        "impressions": 1,
+        "clicks": 0,
+        "ctr": 0
+      },
+      {
+        "query": "co ro je?",
+        "position": 2,
+        "impressions": 1,
+        "clicks": 0,
+        "ctr": 0
+      },
+      {
+        "query": "d.b.m.",
+        "position": 41,
+        "impressions": 1,
+        "clicks": 0,
+        "ctr": 0
+      },
+      {
+        "query": "db m",
+        "position": 5,
+        "impressions": 1,
+        "clicks": 0,
+        "ctr": 0
+      },
+      {
+        "query": "db signal",
+        "position": 34,
+        "impressions": 1,
+        "clicks": 0,
+        "ctr": 0
+      },
+      {
+        "query": "db/m",
+        "position": 10,
+        "impressions": 1,
+        "clicks": 0,
+        "ctr": 0
+      },
+      {
+        "query": "dbm cell signal",
+        "position": 48,
+        "impressions": 1,
+        "clicks": 0,
+        "ctr": 0
+      },
+      {
+        "query": "dbm formula",
+        "position": 14,
+        "impressions": 1,
+        "clicks": 0,
+        "ctr": 0
+      },
+      {
+        "query": "dbm is",
+        "position": 10,
+        "impressions": 1,
+        "clicks": 0,
+        "ctr": 0
+      },
+      {
+        "query": "dbm laying",
+        "position": 18,
+        "impressions": 1,
+        "clicks": 0,
+        "ctr": 0
+      },
+      {
+        "query": "dbm level",
+        "position": 11,
+        "impressions": 1,
+        "clicks": 0,
+        "ctr": 0
+      },
+      {
+        "query": "dbm mean",
+        "position": 11,
+        "impressions": 1,
+        "clicks": 0,
+        "ctr": 0
+      },
+      {
+        "query": "dbm network",
+        "position": 29,
+        "impressions": 1,
+        "clicks": 0,
+        "ctr": 0
+      },
+      {
+        "query": "dbm rating",
+        "position": 22,
+        "impressions": 1,
+        "clicks": 0,
+        "ctr": 0
+      },
+      {
+        "query": "dbm unit meaning",
+        "position": 22,
+        "impressions": 1,
+        "clicks": 0,
+        "ctr": 0
+      },
+      {
+        "query": "dbm0",
+        "position": 5,
+        "impressions": 1,
+        "clicks": 0,
+        "ctr": 0
+      },
+      {
+        "query": "decibel milliwatts",
+        "position": 16,
+        "impressions": 1,
+        "clicks": 0,
+        "ctr": 0
+      },
+      {
+        "query": "definition of dbm",
+        "position": 16,
+        "impressions": 1,
+        "clicks": 0,
+        "ctr": 0
+      },
+      {
+        "query": "difference between db and dbm in telecom",
+        "position": 22,
+        "impressions": 1,
+        "clicks": 0,
+        "ctr": 0
+      },
+      {
+        "query": "difference between dbm and db",
+        "position": 25,
+        "impressions": 1,
+        "clicks": 0,
+        "ctr": 0
+      },
+      {
+        "query": "dropped packets",
+        "position": 1,
+        "impressions": 1,
+        "clicks": 0,
+        "ctr": 0
+      },
+      {
+        "query": "emergency mesh radio exporter",
+        "position": 12,
+        "impressions": 1,
+        "clicks": 0,
+        "ctr": 0
+      },
+      {
+        "query": "eshcore",
+        "position": 10,
+        "impressions": 1,
+        "clicks": 0,
+        "ctr": 0
+      },
+      {
+        "query": "explain dbm",
+        "position": 11,
+        "impressions": 1,
+        "clicks": 0,
+        "ctr": 0
+      },
+      {
+        "query": "explain meshcore",
+        "position": 11,
+        "impressions": 1,
+        "clicks": 0,
+        "ctr": 0
+      },
+      {
+        "query": "export handheld mesh radio",
+        "position": 20,
+        "impressions": 1,
+        "clicks": 0,
+        "ctr": 0
+      },
+      {
+        "query": "export manpack mesh radio system",
+        "position": 8,
+        "impressions": 1,
+        "clicks": 0,
+        "ctr": 0
+      },
+      {
+        "query": "fixed mesh radio exporter",
+        "position": 76,
+        "impressions": 1,
+        "clicks": 0,
+        "ctr": 0
+      },
+      {
+        "query": "hardware recommendations",
+        "position": 11,
+        "impressions": 1,
+        "clicks": 0,
+        "ctr": 0
+      },
+      {
+        "query": "heltec v3 meshcore",
+        "position": 5,
+        "impressions": 1,
+        "clicks": 0,
+        "ctr": 0
+      },
+      {
+        "query": "heltec v3 vs v4",
+        "position": 12,
+        "impressions": 1,
+        "clicks": 0,
+        "ctr": 0
+      },
+      {
+        "query": "heltec v4",
+        "position": 3,
+        "impressions": 1,
+        "clicks": 0,
+        "ctr": 0
+      },
+      {
+        "query": "heltec v4 pinout",
+        "position": 33,
+        "impressions": 1,
+        "clicks": 0,
+        "ctr": 0
+      },
+      {
+        "query": "heltec v4 tx power",
+        "position": 32,
+        "impressions": 1,
+        "clicks": 0,
+        "ctr": 0
+      },
+      {
+        "query": "heltec v4 vs v3",
+        "position": 11,
+        "impressions": 1,
+        "clicks": 0,
+        "ctr": 0
+      },
+      {
+        "query": "how ip mesh radio works",
+        "position": 94,
+        "impressions": 1,
+        "clicks": 0,
+        "ctr": 0
+      },
+      {
+        "query": "how often does this happen",
+        "position": 6,
+        "impressions": 1,
+        "clicks": 0,
+        "ctr": 0
+      },
+      {
+        "query": "how to measure dbm",
+        "position": 11,
+        "impressions": 1,
+        "clicks": 0,
+        "ctr": 0
+      },
+      {
+        "query": "how to use nanovna to test antenna",
+        "position": 8,
+        "impressions": 1,
+        "clicks": 0,
+        "ctr": 0
+      },
+      {
+        "query": "ile takie coś kosztuje",
+        "position": 2,
+        "impressions": 1,
+        "clicks": 0,
+        "ctr": 0
+      },
+      {
+        "query": "import mobile mesh radio",
+        "position": 21,
+        "impressions": 1,
+        "clicks": 0,
+        "ctr": 0
+      },
+      {
+        "query": "internet snr",
+        "position": 51,
+        "impressions": 1,
+        "clicks": 0,
+        "ctr": 0
+      },
+      {
+        "query": "ja",
+        "position": 8,
+        "impressions": 1,
+        "clicks": 0,
+        "ctr": 0
+      },
+      {
+        "query": "ja dat wil ik wel weten",
+        "position": 1,
+        "impressions": 1,
+        "clicks": 0,
+        "ctr": 0
+      },
+      {
+        "query": "ja möchte ich wissen",
+        "position": 13,
+        "impressions": 1,
+        "clicks": 0,
+        "ctr": 0
+      },
+      {
+        "query": "ja, möchte ich",
+        "position": 2,
+        "impressions": 1,
+        "clicks": 0,
+        "ctr": 0
+      },
+      {
+        "query": "lire dbm",
+        "position": 1,
+        "impressions": 1,
+        "clicks": 0,
+        "ctr": 0
+      },
+      {
+        "query": "local mesh",
+        "position": 10,
+        "impressions": 1,
+        "clicks": 0,
+        "ctr": 0
+      },
+      {
+        "query": "lora antenna gain",
+        "position": 33,
+        "impressions": 1,
+        "clicks": 0,
+        "ctr": 0
+      },
+      {
+        "query": "lora noise floor",
+        "position": 11,
+        "impressions": 1,
+        "clicks": 0,
+        "ctr": 0
+      },
+      {
+        "query": "lora sf7",
+        "position": 36,
+        "impressions": 1,
+        "clicks": 0,
+        "ctr": 0
+      },
+      {
+        "query": "lora?",
+        "position": 1,
+        "impressions": 1,
+        "clicks": 0,
+        "ctr": 0
+      },
+      {
+        "query": "lte signal dbm",
+        "position": 50,
+        "impressions": 1,
+        "clicks": 0,
+        "ctr": 0
+      },
+      {
+        "query": "mashcore flash",
+        "position": 7,
+        "impressions": 1,
+        "clicks": 0,
+        "ctr": 0
+      },
+      {
+        "query": "med iphone",
+        "position": 2,
+        "impressions": 1,
+        "clicks": 0,
+        "ctr": 0
+      },
+      {
+        "query": "mehr empfehlungen",
+        "position": 2,
+        "impressions": 1,
+        "clicks": 0,
+        "ctr": 0
+      },
+      {
+        "query": "meschcore",
+        "position": 4,
+        "impressions": 1,
+        "clicks": 0,
+        "ctr": 0
+      },
+      {
+        "query": "mesh block",
+        "position": 7,
+        "impressions": 1,
+        "clicks": 0,
+        "ctr": 0
+      },
+      {
+        "query": "mesh core device",
+        "position": 45,
+        "impressions": 1,
+        "clicks": 0,
+        "ctr": 0
+      },
+      {
+        "query": "mesh core map",
+        "position": 12,
+        "impressions": 1,
+        "clicks": 0,
+        "ctr": 0
+      },
+      {
+        "query": "mesh core nodes",
+        "position": 30,
+        "impressions": 1,
+        "clicks": 0,
+        "ctr": 0
+      },
+      {
+        "query": "mesh monitor",
+        "position": 6,
+        "impressions": 1,
+        "clicks": 0,
+        "ctr": 0
+      },
+      {
+        "query": "mesh network map",
+        "position": 20,
+        "impressions": 1,
+        "clicks": 0,
+        "ctr": 0
+      },
+      {
+        "query": "mesh network monitoring",
+        "position": 24,
+        "impressions": 1,
+        "clicks": 0,
+        "ctr": 0
+      },
+      {
+        "query": "meshcore 433mhz",
+        "position": 41,
+        "impressions": 1,
+        "clicks": 0,
+        "ctr": 0
+      },
+      {
+        "query": "meshcore app for linux",
+        "position": 5,
+        "impressions": 1,
+        "clicks": 0,
+        "ctr": 0
+      },
+      {
+        "query": "meshcore blackberry",
+        "position": 6,
+        "impressions": 1,
+        "clicks": 0,
+        "ctr": 0
+      },
+      {
+        "query": "meshcore board",
+        "position": 13,
+        "impressions": 1,
+        "clicks": 0,
+        "ctr": 0
+      },
+      {
+        "query": "meshcore carpeater",
+        "position": 30,
+        "impressions": 1,
+        "clicks": 0,
+        "ctr": 0
+      },
+      {
+        "query": "meshcore channels",
+        "position": 6,
+        "impressions": 1,
+        "clicks": 0,
+        "ctr": 0
+      },
+      {
+        "query": "meshcore communicator",
+        "position": 17,
+        "impressions": 1,
+        "clicks": 0,
+        "ctr": 0
+      },
+      {
+        "query": "meshcore compatible devices",
+        "position": 1,
+        "impressions": 1,
+        "clicks": 0,
+        "ctr": 0
+      },
+      {
+        "query": "meshcore desktop",
+        "position": 7,
+        "impressions": 1,
+        "clicks": 0,
+        "ctr": 0
+      },
+      {
+        "query": "meshcore encryption",
+        "position": 14,
+        "impressions": 1,
+        "clicks": 0,
+        "ctr": 0
+      },
+      {
+        "query": "meshcore fcc",
+        "position": 19,
+        "impressions": 1,
+        "clicks": 0,
+        "ctr": 0
+      },
+      {
+        "query": "meshcore flash",
+        "position": 9,
+        "impressions": 1,
+        "clicks": 0,
+        "ctr": 0
+      },
+      {
+        "query": "meshcore flasher us",
+        "position": 10,
+        "impressions": 1,
+        "clicks": 0,
+        "ctr": 0
+      },
+      {
+        "query": "meshcore internet bridge",
+        "position": 1,
+        "impressions": 1,
+        "clicks": 0,
+        "ctr": 0
+      },
+      {
+        "query": "meshcore io",
+        "position": 21,
+        "impressions": 1,
+        "clicks": 0,
+        "ctr": 0
+      },
+      {
+        "query": "meshcore karte live",
+        "position": 8,
+        "impressions": 1,
+        "clicks": 0,
+        "ctr": 0
+      },
+      {
+        "query": "meshcore live",
+        "position": 28,
+        "impressions": 1,
+        "clicks": 0,
+        "ctr": 0
+      },
+      {
+        "query": "meshcore live map",
+        "position": 9,
+        "impressions": 1,
+        "clicks": 0,
+        "ctr": 0
+      },
+      {
+        "query": "meshcore map europe",
+        "position": 42,
+        "impressions": 1,
+        "clicks": 0,
+        "ctr": 0
+      },
+      {
+        "query": "meshcore maps",
+        "position": 8,
+        "impressions": 1,
+        "clicks": 0,
+        "ctr": 0
+      },
+      {
+        "query": "meshcore node",
+        "position": 39,
+        "impressions": 1,
+        "clicks": 0,
+        "ctr": 0
+      },
+      {
+        "query": "meshcore node map",
+        "position": 7,
+        "impressions": 1,
+        "clicks": 0,
+        "ctr": 0
+      },
+      {
+        "query": "meshcore packet",
+        "position": 8,
+        "impressions": 1,
+        "clicks": 0,
+        "ctr": 0
+      },
+      {
+        "query": "meshcore relay",
+        "position": 18,
+        "impressions": 1,
+        "clicks": 0,
+        "ctr": 0
+      },
+      {
+        "query": "meshcore sar",
+        "position": 7,
+        "impressions": 1,
+        "clicks": 0,
+        "ctr": 0
+      },
+      {
+        "query": "meshcore server room",
+        "position": 10,
+        "impressions": 1,
+        "clicks": 0,
+        "ctr": 0
+      },
+      {
+        "query": "meshcore terminal",
+        "position": 20,
+        "impressions": 1,
+        "clicks": 0,
+        "ctr": 0
+      },
+      {
+        "query": "meshcore uk",
+        "position": 15,
+        "impressions": 1,
+        "clicks": 0,
+        "ctr": 0
+      },
+      {
+        "query": "meshcore usb",
+        "position": 5,
+        "impressions": 1,
+        "clicks": 0,
+        "ctr": 0
+      },
+      {
+        "query": "meshcore wardriving",
+        "position": 9,
+        "impressions": 1,
+        "clicks": 0,
+        "ctr": 0
+      },
+      {
+        "query": "meshcore windows",
+        "position": 9,
+        "impressions": 1,
+        "clicks": 0,
+        "ctr": 0
+      },
+      {
+        "query": "meshcore world map",
+        "position": 26,
+        "impressions": 1,
+        "clicks": 0,
+        "ctr": 0
+      },
+      {
+        "query": "meshcore.",
+        "position": 17,
+        "impressions": 1,
+        "clicks": 0,
+        "ctr": 0
+      },
+      {
+        "query": "meshcore.ii",
+        "position": 7,
+        "impressions": 1,
+        "clicks": 0,
+        "ctr": 0
+      },
+      {
+        "query": "meshcore.io map",
+        "position": 8,
+        "impressions": 1,
+        "clicks": 0,
+        "ctr": 0
+      },
+      {
+        "query": "meshcorp",
+        "position": 19,
+        "impressions": 1,
+        "clicks": 0,
+        "ctr": 0
+      },
+      {
+        "query": "meshcote",
+        "position": 2,
+        "impressions": 1,
+        "clicks": 0,
+        "ctr": 0
+      },
+      {
+        "query": "meshterm meshcore",
+        "position": 10,
+        "impressions": 1,
+        "clicks": 0,
+        "ctr": 0
+      },
+      {
+        "query": "mosquitto",
+        "position": 8,
+        "impressions": 1,
+        "clicks": 0,
+        "ctr": 0
+      },
+      {
+        "query": "negative dbm",
+        "position": 12,
+        "impressions": 1,
+        "clicks": 0,
+        "ctr": 0
+      },
+      {
+        "query": "node names",
+        "position": 9,
+        "impressions": 1,
+        "clicks": 0,
+        "ctr": 0
+      },
+      {
+        "query": "nome de utilizador",
+        "position": 6,
+        "impressions": 1,
+        "clicks": 0,
+        "ctr": 0
+      },
+      {
+        "query": "nrf52840 with lora use arduino ide",
+        "position": 25,
+        "impressions": 1,
+        "clicks": 0,
+        "ctr": 0
+      },
+      {
+        "query": "observer range",
+        "position": 8,
+        "impressions": 1,
+        "clicks": 0,
+        "ctr": 0
+      },
+      {
+        "query": "oem emergency mesh radio",
+        "position": 14,
+        "impressions": 1,
+        "clicks": 0,
+        "ctr": 0
+      },
+      {
+        "query": "off grid network",
+        "position": 15,
+        "impressions": 1,
+        "clicks": 0,
+        "ctr": 0
+      },
+      {
+        "query": "onemesh map",
+        "position": 7,
+        "impressions": 1,
+        "clicks": 0,
+        "ctr": 0
+      },
+      {
+        "query": "que es meshcore",
+        "position": 8,
+        "impressions": 1,
+        "clicks": 0,
+        "ctr": 0
+      },
+      {
+        "query": "r/dbm",
+        "position": 57,
+        "impressions": 1,
+        "clicks": 0,
+        "ctr": 0
+      },
+      {
+        "query": "radio dbm",
+        "position": 12,
+        "impressions": 1,
+        "clicks": 0,
+        "ctr": 0
+      },
+      {
+        "query": "radio decibels",
+        "position": 6,
+        "impressions": 1,
+        "clicks": 0,
+        "ctr": 0
+      },
+      {
+        "query": "radio measurement",
+        "position": 23,
+        "impressions": 1,
+        "clicks": 0,
+        "ctr": 0
+      },
+      {
+        "query": "radio transmit power range (dbm)",
+        "position": 11,
+        "impressions": 1,
+        "clicks": 0,
+        "ctr": 0
+      },
+      {
+        "query": "rak 19003",
+        "position": 4,
+        "impressions": 1,
+        "clicks": 0,
+        "ctr": 0
+      },
+      {
+        "query": "rak wisblock",
+        "position": 6,
+        "impressions": 1,
+        "clicks": 0,
+        "ctr": 0
+      },
+      {
+        "query": "rssi and snr",
+        "position": 20,
+        "impressions": 1,
+        "clicks": 0,
+        "ctr": 0
+      },
+      {
+        "query": "ru",
+        "position": 1,
+        "impressions": 1,
+        "clicks": 0,
+        "ctr": 0
+      },
+      {
+        "query": "seed meshcore",
+        "position": 43,
+        "impressions": 1,
+        "clicks": 0,
+        "ctr": 0
+      },
+      {
+        "query": "signal dbm",
+        "position": 40,
+        "impressions": 1,
+        "clicks": 0,
+        "ctr": 0
+      },
+      {
+        "query": "snr",
+        "position": 11,
+        "impressions": 1,
+        "clicks": 0,
+        "ctr": 0
+      },
+      {
+        "query": "snr 4g",
+        "position": 37,
+        "impressions": 1,
+        "clicks": 0,
+        "ctr": 0
+      },
+      {
+        "query": "snr line attenuation",
+        "position": 74,
+        "impressions": 1,
+        "clicks": 0,
+        "ctr": 0
+      },
+      {
+        "query": "snr margin (db)",
+        "position": 33,
+        "impressions": 1,
+        "clicks": 0,
+        "ctr": 0
+      },
+      {
+        "query": "t114",
+        "position": 15,
+        "impressions": 1,
+        "clicks": 0,
+        "ctr": 0
+      },
+      {
+        "query": "was bedeutet dbm",
+        "position": 79,
+        "impressions": 1,
+        "clicks": 0,
+        "ctr": 0
+      },
+      {
+        "query": "wat is meshcore",
+        "position": 10,
+        "impressions": 1,
+        "clicks": 0,
+        "ctr": 0
+      },
+      {
+        "query": "what are network observers",
+        "position": 1,
+        "impressions": 1,
+        "clicks": 0,
+        "ctr": 0
+      },
+      {
+        "query": "what are observers",
+        "position": 4,
+        "impressions": 1,
+        "clicks": 0,
+        "ctr": 0
+      },
+      {
+        "query": "what does flood mean",
+        "position": 1,
+        "impressions": 1,
+        "clicks": 0,
+        "ctr": 0
+      },
+      {
+        "query": "what is -40dbm",
+        "position": 7,
+        "impressions": 1,
+        "clicks": 0,
+        "ctr": 0
+      },
+      {
+        "query": "what is a hop count",
+        "position": 12,
+        "impressions": 1,
+        "clicks": 0,
+        "ctr": 0
+      },
+      {
+        "query": "what is a meshcore",
+        "position": 10,
+        "impressions": 1,
+        "clicks": 0,
+        "ctr": 0
+      },
+      {
+        "query": "what is dbm in wifi",
+        "position": 35,
+        "impressions": 1,
+        "clicks": 0,
+        "ctr": 0
+      },
+      {
+        "query": "what is dbm unit",
+        "position": 10,
+        "impressions": 1,
+        "clicks": 0,
+        "ctr": 0
+      },
+      {
+        "query": "what is dbm wifi",
+        "position": 12,
+        "impressions": 1,
+        "clicks": 0,
+        "ctr": 0
+      },
+      {
+        "query": "what is meshcore app",
+        "position": 11,
+        "impressions": 1,
+        "clicks": 0,
+        "ctr": 0
+      },
+      {
+        "query": "what network should i trust with only 15 miles left?",
+        "position": 1,
+        "impressions": 1,
+        "clicks": 0,
+        "ctr": 0
+      },
+      {
+        "query": "where is snr",
+        "position": 5,
+        "impressions": 1,
+        "clicks": 0,
+        "ctr": 0
+      },
+      {
+        "query": "why not v4",
+        "position": 5,
+        "impressions": 1,
+        "clicks": 0,
+        "ctr": 0
+      },
+      {
+        "query": "wifi dbm meaning",
+        "position": 53,
+        "impressions": 1,
+        "clicks": 0,
+        "ctr": 0
+      },
+      {
+        "query": "wireless snr",
+        "position": 8,
+        "impressions": 1,
+        "clicks": 0,
+        "ctr": 0
+      },
+      {
+        "query": "wofür steht dbm",
+        "position": 2,
+        "impressions": 1,
+        "clicks": 0,
+        "ctr": 0
+      },
+      {
+        "query": "would this work",
+        "position": 14,
+        "impressions": 1,
+        "clicks": 0,
+        "ctr": 0
+      },
+      {
+        "query": "yorkshiremesh.org",
+        "position": 25,
+        "impressions": 1,
+        "clicks": 0,
+        "ctr": 0
+      },
+      {
+        "query": "youtube",
+        "position": 4,
+        "impressions": 1,
+        "clicks": 0,
+        "ctr": 0
+      },
+      {
+        "query": "εσύ τι λες",
+        "position": 4,
+        "impressions": 1,
+        "clicks": 0,
+        "ctr": 0
+      },
+      {
+        "query": "безопасность",
+        "position": 7,
+        "impressions": 1,
+        "clicks": 0,
+        "ctr": 0
+      },
+      {
+        "query": "мешкор",
+        "position": 3,
+        "impressions": 1,
+        "clicks": 0,
+        "ctr": 0
+      },
+      {
+        "query": "уровень сигнала в dbm",
+        "position": 30,
+        "impressions": 1,
+        "clicks": 0,
+        "ctr": 0
+      },
+      {
+        "query": "цена",
+        "position": 2,
+        "impressions": 1,
+        "clicks": 0,
+        "ctr": 0
+      }
+    ]
+  },
+  "aeo": {
+    "total": null,
+    "out_of": 12,
+    "mesh_subset": null,
+    "mesh_out_of": 4,
+    "citing_queries": [],
+    "probe_set_version": "2026-07"
+  },
+  "blog_traffic": {
+    "visits": 13370,
+    "count": 33160,
+    "top_pages": [
+      {
+        "path": "/robots.txt",
+        "count": 1210,
+        "visits": 0
+      },
+      {
+        "path": "/",
+        "count": 1210,
+        "visits": 350
+      },
+      {
+        "path": "/favicon.ico",
+        "count": 1010,
+        "visits": 970
+      },
+      {
+        "path": "/cdn-cgi/scripts/7d0fa10a/cloudflare-static/rocket-loader.min.js",
+        "count": 930,
+        "visits": 0
+      },
+      {
+        "path": "/blog/choosing-a-lora-dev-board-for-meshcore/",
+        "count": 740,
+        "visits": 430
+      },
+      {
+        "path": "/blog/same-hardware-different-net/",
+        "count": 640,
+        "visits": 460
+      },
+      {
+        "path": "/blog/what-is-meshcore/",
+        "count": 500,
+        "visits": 340
+      },
+      {
+        "path": "/cf-fonts/v/dm-sans/5.2.8/latin/wght/normal.woff2",
+        "count": 500,
+        "visits": 0
+      },
+      {
+        "path": "/avatar-treehouse.jpg",
+        "count": 500,
+        "visits": 0
+      },
+      {
+        "path": "/_astro/_slug_.CGpPk4eq.css",
+        "count": 500,
+        "visits": 0
+      },
+      {
+        "path": "/favicon.svg",
+        "count": 490,
+        "visits": 0
+      },
+      {
+        "path": "/blog/heltec-vs-rak-for-meshcore/",
+        "count": 480,
+        "visits": 350
+      },
+      {
+        "path": "/cf-fonts/s/dm-mono/5.2.7/latin/400/normal.woff2",
+        "count": 470,
+        "visits": 0
+      },
+      {
+        "path": "/cf-fonts/s/dm-mono/5.2.7/latin/500/normal.woff2",
+        "count": 450,
+        "visits": 0
+      },
+      {
+        "path": "/avatar-resident-advisor.jpg",
+        "count": 440,
+        "visits": 0
+      },
+      {
+        "path": "/cf-fonts/v/google-sans-code/5.2.4/latin/wght/normal.woff2",
+        "count": 410,
+        "visits": 0
+      },
+      {
+        "path": "/blog/what-is-dbm/",
+        "count": 360,
+        "visits": 170
+      },
+      {
+        "path": "/blog/dedicated-meshcore-gateway-or-shared/",
+        "count": 330,
+        "visits": 200
+      },
+      {
+        "path": "/blog/what-is-snr-lora/",
+        "count": 320,
+        "visits": 240
+      },
+      {
+        "path": "/blog/how-lora-mesh-routing-works/",
+        "count": 260,
+        "visits": 180
+      },
+      {
+        "path": "/.well-known/traffic-advice",
+        "count": 250,
+        "visits": 250
+      },
+      {
+        "path": "/blog/measuring-lora-link-margin/",
+        "count": 220,
+        "visits": 180
+      },
+      {
+        "path": "/assets../.env",
+        "count": 200,
+        "visits": 0
+      },
+      {
+        "path": "/blog/setting-up-mosquitto-for-meshcore/",
+        "count": 200,
+        "visits": 160
+      },
+      {
+        "path": "/sitemap-index.xml",
+        "count": 190,
+        "visits": 0
+      },
+      {
+        "path": "/blog/tuning-lora-antenna-swr/",
+        "count": 180,
+        "visits": 110
+      },
+      {
+        "path": "/blog/how-meshcore-repeaters-earn-their-place/",
+        "count": 170,
+        "visits": 120
+      },
+      {
+        "path": "/hero-measuring-lora-link-margin.jpg",
+        "count": 160,
+        "visits": 0
+      },
+      {
+        "path": "/blog/aprs-and-meshcore-what-each-is-for/",
+        "count": 150,
+        "visits": 150
+      },
+      {
+        "path": "/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js",
+        "count": 150,
+        "visits": 0
+      },
+      {
+        "path": "/_astro/FeaturedCarousel.astro_astro_type_script_index_0_lang.C3mUtfbo.js",
+        "count": 140,
+        "visits": 0
+      },
+      {
+        "path": "/blog/every-node-heard-it-twice/",
+        "count": 140,
+        "visits": 70
+      },
+      {
+        "path": "/blog/what-is-a-mesh-network-observer/",
+        "count": 130,
+        "visits": 120
+      },
+      {
+        "path": "/core/.env",
+        "count": 130,
+        "visits": 0
+      },
+      {
+        "path": "/blog/meshcore-node-naming-privacy-markers/",
+        "count": 130,
+        "visits": 100
+      },
+      {
+        "path": "/blog/mesh-networking-at-a-hamfest/",
+        "count": 120,
+        "visits": 120
+      },
+      {
+        "path": "/blog/reading-the-signal/",
+        "count": 120,
+        "visits": 80
+      },
+      {
+        "path": "/blog/how-meshcore-packets-become-a-live-map/",
+        "count": 110,
+        "visits": 100
+      },
+      {
+        "path": "/blog/seeing-your-first-meshcore-packet/",
+        "count": 110,
+        "visits": 80
+      },
+      {
+        "path": "/hero-aprs-and-meshcore-what-each-is-for.jpg",
+        "count": 110,
+        "visits": 0
+      },
+      {
+        "path": "/blog/why-radio-speaks-in-decibels/",
+        "count": 110,
+        "visits": 70
+      },
+      {
+        "path": "/hero-dedicated-meshcore-gateway-or-shared.jpg",
+        "count": 110,
+        "visits": 0
+      },
+      {
+        "path": "/hero-fcc-rules-902-928-mhz-lora.jpg",
+        "count": 110,
+        "visits": 0
+      },
+      {
+        "path": "/staging/.env",
+        "count": 110,
+        "visits": 0
+      },
+      {
+        "path": "/blog/measuring-hop-count-in-your-mesh/",
+        "count": 110,
+        "visits": 90
+      },
+      {
+        "path": "/tags/getting-started/",
+        "count": 110,
+        "visits": 30
+      },
+      {
+        "path": "/api/v1/config",
+        "count": 110,
+        "visits": 30
+      },
+      {
+        "path": "/blog/fcc-rules-902-928-mhz-lora/",
+        "count": 100,
+        "visits": 70
+      },
+      {
+        "path": "/env.bak",
+        "count": 100,
+        "visits": 0
+      },
+      {
+        "path": "/tags/off-grid/",
+        "count": 90,
+        "visits": 60
+      }
+    ]
+  },
+  "referral_ctr": 0.0007479431563201197
+}
